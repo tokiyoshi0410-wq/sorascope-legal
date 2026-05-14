@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SoraScope サポート</title>
+  <style>
+    :root {
+      --primary: #2a82d0;
+      --text: #222;
+      --sub: #555;
+      --bg: #fff;
+      --card-bg: rgba(42, 130, 208, 0.06);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root { --text: #f0f0f0; --sub: #bbb; --bg: #0a1230; --card-bg: rgba(126, 208, 240, 0.08); }
+    }
+    * { box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Hiragino Sans",
+        "Yu Gothic", sans-serif;
+      max-width: 720px;
+      margin: 40px auto;
+      padding: 0 20px 80px;
+      line-height: 1.8;
+      color: var(--text);
+      background: var(--bg);
+    }
+    h1 { border-bottom: 3px solid var(--primary); padding-bottom: 12px; margin-bottom: 24px; }
+    h2 { color: var(--primary); margin-top: 32px; font-size: 1.15rem; }
+    h3 { margin-top: 24px; font-size: 1rem; }
+    p { margin: 12px 0; }
+    ul { padding-left: 1.2em; }
+    li { margin: 6px 0; }
+    .lead { color: var(--sub); margin-bottom: 24px; }
+    .contact-card {
+      background: var(--card-bg);
+      border-radius: 8px;
+      padding: 20px 24px;
+      margin: 24px 0;
+    }
+    .contact-card a { color: var(--primary); font-weight: 700; }
+    .faq { margin-top: 16px; }
+    .faq-q { font-weight: 700; color: var(--primary); margin-top: 16px; }
+    .meta { color: var(--sub); font-size: 0.85rem; margin-top: 48px; padding-top: 16px; border-top: 1px solid #ddd; }
+    a { color: var(--primary); }
+  </style>
+</head>
+<body>
+  <h1>SoraScope サポート</h1>
+  <p class="lead">
+    SoraScope のご利用にあたってお困りのこと・ご要望・不具合報告は、下記の窓口までお寄せください。
+  </p>
+
+  <h2>📮 お問い合わせ窓口</h2>
+  <div class="contact-card">
+    <p><strong>サポートメール:</strong><br>
+      <a href="mailto:tokiyoshi.0410@gmail.com">tokiyoshi.0410@gmail.com</a></p>
+    <p><strong>対応時間:</strong> 不具合報告・機能要望ともにメールで受け付けています。原則として 3 営業日以内に返信いたします (混雑時遅れる場合があります)。</p>
+  </div>
+
+  <h2>📖 よくあるご質問 (FAQ)</h2>
+
+  <div class="faq">
+    <p class="faq-q">Q1. 雨雲が表示されません</p>
+    <p>以下を確認してください:</p>
+    <ul>
+      <li>位置情報の許可が ON になっているか (端末の設定 → SoraScope → 位置情報を許可)</li>
+      <li>インターネット接続があるか</li>
+      <li>設定パネル (右上の歯車) で「現在地の雨予測」のオーバーレイが ON になっているか</li>
+      <li>気象庁のデータが配信中か (深夜のメンテナンス時間帯は一時的に表示されない場合があります)</li>
+    </ul>
+
+    <p class="faq-q">Q2. AR の方角がずれます</p>
+    <p>端末の磁気センサーは、強い電気・金属・スピーカーの近くで干渉を受けます。屋外の開けた場所に移動するか、設定パネル → 校正パネル → 「精密補正 (月 / 太陽)」 で、実際の月や太陽をタップして方角を再校正してください。</p>
+
+    <p class="faq-q">Q3. 通知が届きません</p>
+    <p>以下を確認してください:</p>
+    <ul>
+      <li>端末の通知設定で SoraScope の通知が許可されているか</li>
+      <li>サイレントモード (おやすみモード) になっていないか</li>
+      <li>設定パネルで雨雲到達通知が ON になっているか</li>
+      <li>iOS の場合、バックグラウンド処理を許可しているか</li>
+    </ul>
+
+    <p class="faq-q">Q4. 飛行機が表示されません</p>
+    <p>本アプリは ADSB.fi のオープンデータを利用しています。すべての航空機を捕捉しているわけではなく、特に夜間や郊外では飛行機が少ない場合があります。設定パネルで「近隣飛行機」が ON になっていることもご確認ください。</p>
+
+    <p class="faq-q">Q5. アカウントを削除したい</p>
+    <p>SoraScope はアカウント機能がなく、運営者側にユーザーデータの保存がありません。アプリをアンインストールしていただければ、端末上のキャッシュ・設定はすべて消去されます。Web からの削除リクエストは不要です。</p>
+  </div>
+
+  <h2>🛠 動作環境</h2>
+  <ul>
+    <li><strong>iOS:</strong> 16 以上 (iPhone 推奨、カメラ・位置情報・モーションセンサー使用)</li>
+    <li><strong>Android:</strong> 8.0 (API 26) 以上、カメラ・位置情報・モーション (磁気・加速度) センサー推奨。気圧センサー搭載端末ではより精度の高い気圧表示が可能です。</li>
+    <li><strong>必要な権限:</strong> カメラ、位置情報、モーションセンサー、通知、フォトライブラリ (共有機能を使う場合のみ)</li>
+  </ul>
+
+  <h2>🔗 関連ドキュメント</h2>
+  <ul>
+    <li><a href="privacy.html">プライバシーポリシー</a></li>
+    <li><a href="terms.html">利用規約</a></li>
+    <li><a href="credits.html">クレジット (データソース / OSS)</a></li>
+  </ul>
+
+  <p class="meta">
+    最終更新日: 2026-05-15<br>
+    SoraScope 開発者
+  </p>
+</body>
+</html>

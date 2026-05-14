@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SoraScope 法的文書</title>
+  <style>
+    :root {
+      --primary: #2a82d0;
+      --text: #222;
+      --sub: #555;
+      --bg: #fff;
+      --card-bg: rgba(42, 130, 208, 0.06);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --text: #f0f0f0;
+        --sub: #bbb;
+        --bg: #0a1230;
+        --card-bg: rgba(126, 208, 240, 0.1);
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Hiragino Sans",
+        "Yu Gothic", sans-serif;
+      max-width: 720px;
+      margin: 40px auto;
+      padding: 0 20px 80px;
+      line-height: 1.8;
+      color: var(--text);
+      background: var(--bg);
+    }
+    h1 {
+      border-bottom: 3px solid var(--primary);
+      padding-bottom: 12px;
+      margin-bottom: 24px;
+    }
+    h2 {
+      color: var(--primary);
+      margin-top: 32px;
+      font-size: 1.15rem;
+    }
+    p { margin: 12px 0; }
+    .lead { color: var(--sub); margin-bottom: 24px; font-size: 1rem; }
+    .doc-list { list-style: none; padding: 0; }
+    .doc-list li {
+      background: var(--card-bg);
+      border-radius: 8px;
+      padding: 16px 20px;
+      margin-bottom: 12px;
+    }
+    .doc-list a {
+      color: var(--primary);
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 1.05rem;
+    }
+    .doc-list a:hover { text-decoration: underline; }
+    .doc-desc { color: var(--sub); font-size: 0.9rem; margin-top: 4px; }
+    .meta {
+      color: var(--sub);
+      font-size: 0.85rem;
+      margin-top: 48px;
+      padding-top: 16px;
+      border-top: 1px solid #ddd;
+    }
+  </style>
+</head>
+<body>
+  <h1>SoraScope 法的文書</h1>
+  <p class="lead">
+    SoraScope は、スマートフォンを空にかざすだけで雨雲・気象・空気質・近隣の飛行機・月や星空を AR で可視化する気象観察アプリです。
+    このページでは、アプリの利用規約・プライバシーポリシー・出典情報・お問い合わせ窓口を公開しています。
+  </p>
+
+  <ul class="doc-list">
+    <li>
+      <a href="privacy.html">🔒 プライバシーポリシー</a>
+      <div class="doc-desc">本アプリで取り扱う情報、第三者 API への送信、収集しない情報の一覧。</div>
+    </li>
+    <li>
+      <a href="terms.html">📜 利用規約</a>
+      <div class="doc-desc">本アプリの利用条件・免責事項・知的財産・準拠法など。</div>
+    </li>
+    <li>
+      <a href="credits.html">🙏 クレジット (OSS / API)</a>
+      <div class="doc-desc">本アプリが利用する第三者データ・OSS ライブラリの出典・ライセンス一覧。</div>
+    </li>
+    <li>
+      <a href="support.html">📮 サポート</a>
+      <div class="doc-desc">よくあるご質問、お問い合わせ窓口、動作環境。</div>
+    </li>
+  </ul>
+
+  <p class="meta">
+    最終更新日: 2026-05-15<br>
+    SoraScope 開発者
+  </p>
+</body>
+</html>
