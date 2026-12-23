@@ -59,7 +59,7 @@
 
   <h3>1.1 位置情報 (緯度・経度・heading)</h3>
   <ul>
-    <li><strong>用途</strong>: 現在地周辺の雨雲・空気質・気圧・風・近隣飛行機・気象警報・避難所検索・天体位置計算</li>
+    <li><strong>用途</strong>: 現在地周辺の雨雲・空気質・気圧・風・近隣飛行機・避難所検索・天体位置計算</li>
     <li><strong>取得頻度</strong>: アプリ起動中、約 5 秒ごとに更新 (移動時のみ実質更新)</li>
     <li><strong>送信先</strong>: 後述の第三者 API へのリクエストに含まれる</li>
     <li><strong>保存</strong>: 本アプリ内に永続保存しない (メモリ上のみ)</li>
@@ -97,9 +97,9 @@
       <tr><th>提供元</th><th>送信内容</th><th>用途</th><th>ライセンス</th></tr>
     </thead>
     <tbody>
-      <tr><td>気象庁 (jma.go.jp)</td><td>タイル座標、都道府県コード</td><td>雨雲・雷・衛星画像・気象警報・津波警報</td><td>公共データ利用規約</td></tr>
-      <tr><td>Open-Meteo</td><td>緯度・経度</td><td>気温・湿度・気圧・風・UV・雲量・降水・空気質・花粉</td><td>CC BY 4.0</td></tr>
-      <tr><td>ADSB.fi (opendata.adsb.fi)</td><td>緯度・経度・半径</td><td>近隣飛行機 ADS-B 取得</td><td>CC0 1.0</td></tr>
+      <tr><td>気象庁 (jma.go.jp)</td><td>タイル座標</td><td>雨雲・雷・衛星画像</td><td>公共データ利用規約</td></tr>
+      <tr><td>Open-Meteo</td><td>緯度・経度</td><td>気温・湿度・気圧・風・UV・雲量・降水・空気質</td><td>CC BY 4.0</td></tr>
+      <tr><td>ADSB.fi (opendata.adsb.fi)</td><td>緯度・経度・半径</td><td>近隣飛行機 ADS-B 取得</td><td>adsb.fi 利用規約 (個人・非商用)</td></tr>
       <tr><td>OpenStreetMap (tile.openstreetmap.org)</td><td>タイル座標</td><td>マップ画面の地図表示</td><td>ODbL</td></tr>
       <tr><td>Celestrak (celestrak.org)</td><td>なし</td><td>ISS 軌道データ (TLE) のみ取得</td><td>Public Domain</td></tr>
       <tr><td>unpkg (unpkg.com)</td><td>なし (静的 JS/CSS の取得)</td><td>マップ画面内で使用する Leaflet ライブラリの読込み</td><td>CDN サービス</td></tr>
